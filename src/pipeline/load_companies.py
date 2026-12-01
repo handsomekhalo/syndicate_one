@@ -26,8 +26,6 @@ def load_companies(companies):
         RETURNING company_id;
     """
 
-    # Your task: implement the database connection,
-    # cursor, loop and inserted_count logic.
     
     with get_db_connection() as connection:
         with connection.cursor() as cursor:

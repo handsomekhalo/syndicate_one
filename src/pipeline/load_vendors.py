@@ -22,7 +22,7 @@ def load_vendors(vendors, tenant_id):
         RETURNING id;
     """
 
-    # Your task:
+   
     # 1. Open the database connection and cursor.
     with get_db_connection() as connection:
         with connection.cursor() as cursor:
@@ -46,9 +46,6 @@ def load_vendors(vendors, tenant_id):
 
 
         return inserted_count
-    # 2. Loop through vendors.
-    # 3. Copy each vendor dictionary.
-    # 4. Override tenant_id using the function argument.
-    # 5. Execute the parameterized SQL query.
-    # 6. Count successful insertions.
+
+
 

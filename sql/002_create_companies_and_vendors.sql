@@ -4,6 +4,7 @@ CREATE TABLE IF NOT EXISTS companies (
     registration_number TEXT NOT NULL UNIQUE,
     city TEXT,
     is_active BOOLEAN NOT NULL
+    bank_account_ref TEXT
 );
 
 CREATE TABLE IF NOT EXISTS vendors (

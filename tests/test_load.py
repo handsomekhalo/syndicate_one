@@ -42,6 +42,8 @@ class TestEmployeeLoading(unittest.TestCase):
                         WHERE tenant_id = %s
                           AND employer_id = %s
                           AND employee_id = %s
+
+            
                         """,
                         (tenant_id, "TEST-COMPANY", employee_id),
                     )
