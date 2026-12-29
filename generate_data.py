@@ -24,3 +24,6 @@ def main():
 
     print(f"Exported {len(companies)} companies")
     print(f"Exported {len(vendors)} vendors")
+
+if __name__ == "__main__":
+    main()

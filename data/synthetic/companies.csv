@@ -1,6 +1,6 @@
 company_id,company_name,registration_number,city,is_active,bank_account_ref
-COMP-0001,"Richards, Lawrence and Hyde",REG-000001,Raymondfurt,True,ACC-752516
-COMP-0002,Blake-Thompson,REG-000002,Lake Elliott,True,ACC-682231
-COMP-0003,"Burgess, Davis and Jones",REG-000003,Taylorport,True,ACC-926463
-COMP-0004,"Dickinson, Spencer and Bradley",REG-000004,Boothmouth,True,ACC-156015
-COMP-0005,Lawrence Ltd,REG-000005,Bartonshire,True,ACC-496360
+COMP-0001,"Thornton, Norton and Rhodes",REG-000001,East Toby,True,ACC-111111
+COMP-0002,Jones LLC,REG-000002,South Molly,True,ACC-222222
+COMP-0003,Jenkins-Blackburn,REG-000003,Conorport,True,ACC-222222
+COMP-0004,"Khan, Jackson and Turnbull",REG-000004,Lake Pauline,True,ACC-782757
+COMP-0005,Green-Bond,REG-000005,East Paul,True,ACC-804980
