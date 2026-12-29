@@ -60,6 +60,8 @@ def export_employees_to_csv(employees, file_path):
 if __name__ == "__main__":
     employees = generate_employees(5)
 
+    employees[0]["bank_account_ref"] = "ACC-111111"  # DR001
+
     export_employees_to_csv(
         employees,
         "data/synthetic/employees.csv"

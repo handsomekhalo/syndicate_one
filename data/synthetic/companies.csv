@@ -1,6 +1,6 @@
 company_id,company_name,registration_number,city,is_active,bank_account_ref
-COMP-0001,Cooke-Smith,REG-000001,Ianstad,True,ACC-404860
-COMP-0002,"Turner, Roberts and Taylor",REG-000002,Bellchester,True,ACC-823489
-COMP-0003,Bennett Group,REG-000003,East Abigailmouth,True,ACC-693283
-COMP-0004,Bolton-Smart,REG-000004,Port Leighside,True,ACC-437775
-COMP-0005,Roberts-Simmons,REG-000005,Burtonbury,True,ACC-548197
+COMP-0001,"Richards, Lawrence and Hyde",REG-000001,Raymondfurt,True,ACC-752516
+COMP-0002,Blake-Thompson,REG-000002,Lake Elliott,True,ACC-682231
+COMP-0003,"Burgess, Davis and Jones",REG-000003,Taylorport,True,ACC-926463
+COMP-0004,"Dickinson, Spencer and Bradley",REG-000004,Boothmouth,True,ACC-156015
+COMP-0005,Lawrence Ltd,REG-000005,Bartonshire,True,ACC-496360
