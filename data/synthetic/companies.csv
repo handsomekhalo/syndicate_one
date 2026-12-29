@@ -1,6 +1,6 @@
-company_id,company_name,registration_number,city,is_active
-COMP-0001,Price-Stone,REG-000001,Port Eileenstad,True
-COMP-0002,"Wells, Byrne and Holmes",REG-000002,Graemeville,True
-COMP-0003,Black and Sons,REG-000003,Reeceberg,True
-COMP-0004,Morris-Hussain,REG-000004,Tomhaven,True
-COMP-0005,Page-Gill,REG-000005,Atkinston,True
+company_id,company_name,registration_number,city,is_active,bank_account_ref
+COMP-0001,Cooke-Smith,REG-000001,Ianstad,True,ACC-404860
+COMP-0002,"Turner, Roberts and Taylor",REG-000002,Bellchester,True,ACC-823489
+COMP-0003,Bennett Group,REG-000003,East Abigailmouth,True,ACC-693283
+COMP-0004,Bolton-Smart,REG-000004,Port Leighside,True,ACC-437775
+COMP-0005,Roberts-Simmons,REG-000005,Burtonbury,True,ACC-548197

@@ -1,6 +1,7 @@
 from faker import Faker
 
 fake = Faker("en_GB")
+import random
 
 
 def generate_company(company_id):
@@ -10,6 +11,7 @@ def generate_company(company_id):
         "registration_number": f"REG-{company_id:06d}",
         "city": fake.city(),
         "is_active": True,
+         "bank_account_ref": f"ACC-{random.randint(100000, 999999)}",
     }
 
 
