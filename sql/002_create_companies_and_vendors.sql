@@ -3,7 +3,7 @@ CREATE TABLE IF NOT EXISTS companies (
     company_name TEXT NOT NULL,
     registration_number TEXT NOT NULL UNIQUE,
     city TEXT,
-    is_active BOOLEAN NOT NULL
+    is_active BOOLEAN NOT NULL,
     bank_account_ref TEXT
 );
 
